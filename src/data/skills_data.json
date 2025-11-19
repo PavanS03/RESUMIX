@@ -1,0 +1,136 @@
+{
+  "web_development": {
+    "keywords": [
+      "html",
+      "css",
+      "javascript",
+      "react",
+      "angular",
+      "vue",
+      "nodejs",
+      "express",
+      "bootstrap",
+      "tailwind",
+      "rest api",
+      "mongodb",
+      "firebase",
+      "git",
+      "github",
+      "typescript"
+    ],
+    "soft_skills": [
+      "communication",
+      "teamwork",
+      "problem solving",
+      "adaptability",
+      "time management"
+    ]
+  },
+  "data_science": {
+    "keywords": [
+      "python",
+      "numpy",
+      "pandas",
+      "matplotlib",
+      "seaborn",
+      "machine learning",
+      "deep learning",
+      "tensorflow",
+      "pytorch",
+      "scikit learn",
+      "data visualization",
+      "statistics",
+      "data cleaning",
+      "sql",
+      "powerbi"
+    ],
+    "soft_skills": [
+      "analytical thinking",
+      "critical reasoning",
+      "presentation",
+      "attention to detail"
+    ]
+  },
+  "cloud_computing": {
+    "keywords": [
+      "aws",
+      "azure",
+      "gcp",
+      "docker",
+      "kubernetes",
+      "ci cd",
+      "linux",
+      "terraform",
+      "devops",
+      "serverless",
+      "cloud architecture",
+      "virtualization"
+    ],
+    "soft_skills": [
+      "system thinking",
+      "collaboration",
+      "security awareness"
+    ]
+  },
+  "cyber_security": {
+    "keywords": [
+      "penetration testing",
+      "vulnerability assessment",
+      "network security",
+      "firewalls",
+      "encryption",
+      "incident response",
+      "ethical hacking",
+      "nmap",
+      "wireshark",
+      "malware analysis",
+      "security audit"
+    ],
+    "soft_skills": [
+      "attention to detail",
+      "risk assessment",
+      "critical thinking"
+    ]
+  },
+  "mobile_app_development": {
+    "keywords": [
+      "flutter",
+      "dart",
+      "kotlin",
+      "swift",
+      "android studio",
+      "xcode",
+      "firebase",
+      "push notifications",
+      "ui design",
+      "responsive layout",
+      "app deployment"
+    ],
+    "soft_skills": [
+      "creativity",
+      "user empathy",
+      "communication"
+    ]
+  },
+  "artificial_intelligence": {
+    "keywords": [
+      "python",
+      "neural networks",
+      "nlp",
+      "computer vision",
+      "opencv",
+      "transformers",
+      "llm",
+      "bert",
+      "gpt",
+      "keras",
+      "tensorflow",
+      "reinforcement learning"
+    ],
+    "soft_skills": [
+      "research mindset",
+      "logical reasoning",
+      "data-driven thinking"
+    ]
+  }
+}
